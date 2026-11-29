@@ -20,7 +20,7 @@ Just ask Claude naturally:
 In Claude Code:
 
 ```
-/plugin marketplace add YOUR_GITHUB_USERNAME/cleaning-biz-copilot
+/plugin marketplace add salvucci80/cleaning-biz-copilot
 /plugin install cleaning-biz-copilot@buildervault-plugins
 ```
 
