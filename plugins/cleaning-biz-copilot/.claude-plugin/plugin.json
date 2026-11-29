@@ -16,5 +16,8 @@
     "maid service"
   ],
   "repository": "https://github.com/salvucci80/buildervault-claude-plugins",
-  "displayName": "Cleaning Biz Copilot"
+  "displayName": "Cleaning Biz Copilot",
+  "privacyPolicyUrl": "https://github.com/salvucci80/buildervault-claude-plugins/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/salvucci80/buildervault-claude-plugins/issues",
+  "documentationUrl": "https://github.com/salvucci80/buildervault-claude-plugins#readme"
 }
