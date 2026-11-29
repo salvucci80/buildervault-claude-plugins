@@ -24,10 +24,10 @@ In Claude Code:
 /plugin install cleaning-biz-copilot@buildervault-plugins
 ```
 
-## Pro version (coming soon)
+## Want more? Get Pro ($29)
 
-Coming soon to the Pro version: a pricing calculator tuned to your market, a full message library (50+ templates), a hiring and onboarding kit for cleaners, an upsell playbook, and a social media content pack.
-👉 [Get Pro](https://buildervault.xyz)
+Pricing calculator built on your real costs, 55 client message templates, a hiring and onboarding kit, an upsell playbook and a 30-day social content plan.
+👉 [Get Cleaning Biz Copilot Pro](https://vaultbuilder.gumroad.com/l/cbcp)
 
 ## Need a booking website for your cleaning business?
 
