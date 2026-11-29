@@ -1,7 +1,7 @@
 {
   "name": "buildervault-plugins",
   "owner": {
-    "name": "Sal",
+    "name": "BuilderVault",
     "url": "https://buildervault.xyz"
   },
   "metadata": {
@@ -14,7 +14,13 @@
       "description": "Quotes, client messages and job checklists for residential and commercial cleaning businesses.",
       "version": "1.0.0",
       "category": "business",
-      "keywords": ["cleaning", "small business", "quotes", "service business", "maid service"]
+      "keywords": [
+        "cleaning",
+        "small business",
+        "quotes",
+        "service business",
+        "maid service"
+      ]
     }
   ]
 }
