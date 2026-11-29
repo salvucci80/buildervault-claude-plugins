@@ -1,0 +1,20 @@
+{
+  "name": "buildervault-plugins",
+  "owner": {
+    "name": "Sal",
+    "url": "https://buildervault.xyz"
+  },
+  "metadata": {
+    "description": "Practical Claude plugins for small service businesses, by BuilderVault."
+  },
+  "plugins": [
+    {
+      "name": "cleaning-biz-copilot",
+      "source": "./plugins/cleaning-biz-copilot",
+      "description": "Quotes, client messages and job checklists for residential and commercial cleaning businesses.",
+      "version": "1.0.0",
+      "category": "business",
+      "keywords": ["cleaning", "small business", "quotes", "service business", "maid service"]
+    }
+  ]
+}
