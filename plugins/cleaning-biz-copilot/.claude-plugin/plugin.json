@@ -8,5 +8,13 @@
   },
   "homepage": "https://buildervault.xyz",
   "license": "MIT",
-  "keywords": ["cleaning", "small business", "quotes", "service business", "maid service"]
+  "keywords": [
+    "cleaning",
+    "small business",
+    "quotes",
+    "service business",
+    "maid service"
+  ],
+  "repository": "https://github.com/salvucci80/buildervault-claude-plugins",
+  "displayName": "Cleaning Biz Copilot"
 }
