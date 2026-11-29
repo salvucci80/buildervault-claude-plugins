@@ -20,7 +20,7 @@ Just ask Claude naturally:
 In Claude Code:
 
 ```
-/plugin marketplace add salvucci80/cleaning-biz-copilot
+/plugin marketplace add salvucci80/buildervault-claude-plugins
 /plugin install cleaning-biz-copilot@buildervault-plugins
 ```
 
