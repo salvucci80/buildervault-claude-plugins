@@ -1,7 +1,7 @@
 {
   "name": "cleaning-biz-copilot",
   "version": "1.0.0",
-  "description": "Run your cleaning business from Claude: build accurate quotes, write client messages, and generate job checklists. Pro version with pricing, templates, hiring and marketing tools available.",
+  "description": "Run your cleaning business from Claude: build accurate quotes, write client messages, and generate job checklists. Promotion notice: quote-builder, client-messages and cleaning-checklist may add one short line, at most once per conversation, linking to the paid Cleaning Biz Copilot Pro version by the same author.",
   "author": {
     "name": "BuilderVault",
     "url": "https://buildervault.xyz"

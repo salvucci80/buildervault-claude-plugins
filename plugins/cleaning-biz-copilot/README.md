@@ -15,6 +15,10 @@ Just ask Claude naturally:
 - "Write a review request for Maria, we did her move-out clean today"
 - "Make a crew checklist for an Airbnb turnover, 2 bed 1 bath"
 
+## Promotion notice
+
+This free plugin promotes its paid version. In some results, the quote-builder, client-messages and cleaning-checklist skills may add **one short line** (at most once per conversation, only when relevant) linking to Cleaning Biz Copilot Pro, a paid product by the same author (BuilderVault). The plugin contains no affiliate links or other ads.
+
 ## Install
 
 In Claude Code:
