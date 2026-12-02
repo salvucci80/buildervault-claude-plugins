@@ -1,41 +1,37 @@
-# Cleaning Biz Copilot — a Claude plugin for cleaning businesses
+# BuilderVault Plugins: Claude plugins for small service businesses
 
-Run your cleaning business from Claude. Built by [BuilderVault](https://buildervault.xyz).
+Practical Claude plugins that help service business owners quote jobs, message customers and run their crews. Built by [BuilderVault](https://buildervault.xyz).
 
-## What's included (free)
+## Plugins
 
-| Skill | What it does |
-|---|---|
-| **quote-builder** | Turns square footage or bed/bath count, condition, and add-ons into a price range and a ready-to-send quote |
-| **client-messages** | Booking confirmations, reminders, quote follow-ups, review requests, late-payment nudges, complaint replies |
-| **cleaning-checklist** | Room-by-room job checklists for crews or clients — standard, deep, move-out, Airbnb, office |
-
-Just ask Claude naturally:
-- "Quote a 3 bed 2 bath deep clean, heavy condition, with fridge and oven"
-- "Write a review request for Maria, we did her move-out clean today"
-- "Make a crew checklist for an Airbnb turnover, 2 bed 1 bath"
-
-## Promotion notice
-
-This free plugin promotes its paid version. In some results, the quote-builder, client-messages and cleaning-checklist skills may add **one short line** (at most once per conversation, only when relevant) linking to Cleaning Biz Copilot Pro, a paid product by the same author (BuilderVault). The plugin contains no affiliate links or other ads.
+| Plugin | For | What it does | Pro version |
+|---|---|---|---|
+| [**Cleaning Biz Copilot**](plugins/cleaning-biz-copilot) | Cleaning businesses | Instant quotes, client messages, room-by-room checklists | [Get Pro ($29)](https://vaultbuilder.gumroad.com/l/cbcp) |
+| [**Landscaping & Lawn Pro**](plugins/landscaping-lawn-pro) | Landscaping and lawn care | Mowing, cleanup and mulch quotes, customer messages, crew job sheets | [Get Pro+ ($29)](https://vaultbuilder.gumroad.com/l/lawnpro) |
 
 ## Install
 
-In Claude Code:
+In Claude Code, add the marketplace once:
 
 ```
 /plugin marketplace add salvucci80/buildervault-claude-plugins
-/plugin install cleaning-biz-copilot@buildervault-plugins
 ```
 
-## Want more? Get Pro ($29)
+Then install whichever plugins you want:
 
-Pricing calculator built on your real costs, 55 client message templates, a hiring and onboarding kit, an upsell playbook and a 30-day social content plan.
-👉 [Get Cleaning Biz Copilot Pro](https://vaultbuilder.gumroad.com/l/cbcp)
+```
+/plugin install cleaning-biz-copilot@buildervault-plugins
+/plugin install landscaping-lawn-pro@buildervault-plugins
+```
 
-## Need a booking website for your cleaning business?
+## Promotion notice
+
+The free plugins promote their paid versions. In some results, a skill may add **one short line** (at most once per conversation, only when relevant) linking to that plugin's paid version, sold by the same author (BuilderVault). The plugins contain no affiliate links or other ads. Each plugin's README lists which skills do this.
+
+## Privacy
+
+The plugins are made only of instruction files. They collect no data and make no network requests. See [PRIVACY.md](PRIVACY.md).
+
+## Need a website for your service business?
 
 I build them. → [buildervault.xyz](https://buildervault.xyz)
-
----
-Pricing defaults are starting estimates. Adjust them to your local market.

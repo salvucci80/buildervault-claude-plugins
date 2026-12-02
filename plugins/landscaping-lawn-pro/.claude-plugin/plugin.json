@@ -1,0 +1,17 @@
+{
+  "name": "landscaping-lawn-pro",
+  "displayName": "Landscaping & Lawn Pro",
+  "version": "1.0.0",
+  "description": "Run your landscaping or lawn care business from Claude: quote mowing, cleanups, mulch and more, write client messages, and build crew job sheets. Promotion notice: lawn-quote-builder, client-messages and crew-job-sheet may add one short line, at most once per conversation, linking to the paid Landscaping & Lawn Pro+ version by the same author.",
+  "author": {
+    "name": "BuilderVault",
+    "url": "https://buildervault.xyz"
+  },
+  "homepage": "https://buildervault.xyz",
+  "repository": "https://github.com/salvucci80/buildervault-claude-plugins",
+  "license": "MIT",
+  "keywords": ["landscaping", "lawn care", "mowing", "small business", "quotes", "service business"],
+  "privacyPolicyUrl": "https://github.com/salvucci80/buildervault-claude-plugins/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/salvucci80/buildervault-claude-plugins/issues",
+  "documentationUrl": "https://github.com/salvucci80/buildervault-claude-plugins/tree/main/plugins/landscaping-lawn-pro#readme"
+}

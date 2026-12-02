@@ -21,6 +21,20 @@
         "service business",
         "maid service"
       ]
+    },
+    {
+      "name": "landscaping-lawn-pro",
+      "source": "./plugins/landscaping-lawn-pro",
+      "description": "Quotes, customer messages and crew job sheets for landscaping and lawn care businesses.",
+      "version": "1.0.0",
+      "category": "business",
+      "keywords": [
+        "landscaping",
+        "lawn care",
+        "mowing",
+        "small business",
+        "quotes"
+      ]
     }
   ]
 }
